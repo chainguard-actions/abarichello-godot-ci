@@ -6,4 +6,4 @@ branding:
   icon: git-merge
 runs: 
   using: 'docker'
-  image: 'docker://barichello/godot-ci:latest@sha256:622e5ca81b54cd8038ecf7de5d157b47efc800d7cf635af2eec18a6aee4bab7e'
+  image: 'docker://barichello/godot-ci:latest@sha256:cdcca31e9194fd59a68a63f4b1b9c3981716819c520cd6f7966c5d72ca7246bd'
